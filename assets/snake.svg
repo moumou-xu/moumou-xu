@@ -424,12 +424,12 @@
 <use href="#cell" x="816" y="96"/>
 <use href="#cell" x="832" y="0"/>
 </g>
-<use class="d9" href="#cell" x="704" y="32" fill="#09694f"/>
-<use class="d10" href="#cell" x="704" y="48" fill="#09694f"/>
-<use class="d14" href="#cell" x="720" y="0" fill="#09694f"/>
-<use class="d22" href="#cell" x="768" y="80" fill="#09694f"/>
-<use class="d24" href="#cell" x="784" y="64" fill="#09694f"/>
-<use class="d28" href="#cell" x="800" y="16" fill="#09694f"/>
+<use class="d9" href="#cell" x="704" y="32" fill="#19996d"/>
+<use class="d10" href="#cell" x="704" y="48" fill="#65c79f"/>
+<use class="d14" href="#cell" x="720" y="0" fill="#65c79f"/>
+<use class="d22" href="#cell" x="768" y="80" fill="#65c79f"/>
+<use class="d24" href="#cell" x="784" y="64" fill="#65c79f"/>
+<use class="d28" href="#cell" x="800" y="16" fill="#65c79f"/>
 <use class="d31" href="#cell" x="832" y="0" fill="#09694f"/>
 <g class="snake" style="animation-delay:0.9600s">
 <rect x="4.5" y="4.5" width="7" height="7" rx="4" fill="#d94d24" opacity="0.370"/>
