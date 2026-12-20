@@ -1,4 +1,4 @@
-# 👋 Hi there, I’m Xu Junhao.
+<h1 align="center">👋 Hi there, I’m Xu Junhao.</h1>
 
 I enjoy experimenting, thinking, learning, and creating.
 
@@ -25,13 +25,13 @@ I’m also a fan of **open-source projects** of all kinds.
 
 <a name="technical-stack"></a>
 
-## 🔧 Technical Stack (Still Expanding)
+<h2 align="center">🔧 Technical Stack (Still Expanding)</h2>
 
-I started in **full-stack development** and later helped train an audiovisual model at [iFLYTEK](https://www.iflytek.com/en/about-us/about.html). Today, I focus on **computer vision for medical imaging**. Looking ahead, I’d like to explore cross-modal vision models through open-source projects.
+I started in **full-stack development** and later helped train an audiovisual model at [iFLYTEK](https://www.iflytek.com/en/about-us/about.html). I now develop models that predict **spatial patterns of gene expression from histopathology slides**. I’d like to explore cross-modal vision models through open-source projects.
 
 ![Python](./assets/python.svg) ![PyTorch](./assets/pytorch.svg) ![torchvision](./assets/torchvision.svg) ![CUDA 12.1](./assets/cuda.svg) ![Anaconda](./assets/anaconda.svg)
 
-My **master’s research at NUIST** focuses on spatial transcriptomics, including [st_pre](https://github.com/moumou-xu/st_pre) and [deepspot_test](https://github.com/moumou-xu/deepspot_test).
+For my **master’s research at NUIST**, I pair H&E slides with spatial transcriptomics data in [st_pre](https://github.com/moumou-xu/st_pre) and [deepspot_test](https://github.com/moumou-xu/deepspot_test).
 
 ![NumPy](./assets/numpy.svg) ![pandas](./assets/pandas.svg) ![SciPy](./assets/scipy.svg) ![scikit-learn](./assets/scikit.svg)
 
@@ -47,7 +47,7 @@ As an **undergraduate at HAUST**, I built web applications and WeChat Mini Progr
 
 - **Education**
   - **Master’s studies** · [Nanjing University of Information Science and Technology](https://www.nuist.edu.cn/) (NUIST)<br>
-    Research focus · Computer vision for medical imaging and spatial transcriptomics.
+    Research focus · Predicting spatial gene expression from histopathology images.
   - **Bachelor’s degree in Software Engineering** · [Henan University of Science and Technology](https://english.haust.edu.cn/) (HAUST)
 - **Work Experience**
   - **Intern** · [iFLYTEK](https://www.iflytek.com/en/about-us/about.html)<br>
