@@ -1,20 +1,25 @@
 # 👋 Hi there, I’m Xu Junhao.
 
-I like learning by building things. Lately, I’ve been curious about how AI models learn from images, audio and video.
+I’m curious by nature. I love trying new things, thinking about how they work, and **turning what I learn into something of my own**.
 
-I work on **computer vision for medical imaging**, with a focus on **spatial transcriptomics**.
+I’m also a fan of **open-source projects** of all kinds, from tiny weekend experiments to everyday developer tools.
 
-How much of a tissue slide does a model need to see to predict gene expression at a single spot? That’s the question behind my current experiments.
+One of my favorite things about open source is seeing how two people can solve the same problem in completely different ways.
 
+<p>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/snake-dark.svg">
   <img src="./assets/snake.svg" width="100%" alt="A snake follows the active days on my GitHub contribution calendar.">
 </picture>
+</p>
 
-- 🔭 I focus on **software development, AI and open-source projects**.
-- 🌱 I’m learning how **cross-modal vision models** connect images with other kinds of data.
-- 🤝 I’m **open to collaboration** on computer vision, AI tools and open-source software.
-- 🥅 **2026 goal** · Build a balanced daily routine, study consistently and take better care of my physical health.
+🔭 **My focus** · Software development, AI, and open source.
+
+🌱 **Currently learning** · How cross-modal vision models connect images with text and audio.
+
+🤝 **Open to collaboration** · I’d love to work together on computer vision, AI tools, or open-source software.
+
+🥅 **2026 goal** · Build a healthier routine, study consistently, and make time for exercise.
 
 <a name="technical-stack"></a>
 
