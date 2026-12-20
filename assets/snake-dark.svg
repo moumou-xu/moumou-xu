@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 848 112" width="848" height="112">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 848 160" width="848" height="160">
 <title>Xu Junhao · GitHub contributions over the past year</title>
 <style>
 .day{fill:#202b37}
@@ -54,6 +54,24 @@
 @keyframes eat28{0%,58.333%{opacity:1}59.375%,85.417%{opacity:0}100%{opacity:1}}
 .d31{animation:eat31 7.680s linear infinite}
 @keyframes eat31{0%,64.583%{opacity:1}65.625%,85.417%{opacity:0}100%{opacity:1}}
+.remaining{transform-origin:848px 0;animation:collect 7.680s linear infinite}
+@keyframes collect{
+18.750%{transform:scaleX(1.000000)}
+19.792%{transform:scaleX(0.857143)}
+20.833%{transform:scaleX(0.857143)}
+21.875%{transform:scaleX(0.714286)}
+29.167%{transform:scaleX(0.714286)}
+30.208%{transform:scaleX(0.571429)}
+45.833%{transform:scaleX(0.571429)}
+46.875%{transform:scaleX(0.428571)}
+50.000%{transform:scaleX(0.428571)}
+51.042%{transform:scaleX(0.285714)}
+58.333%{transform:scaleX(0.285714)}
+59.375%{transform:scaleX(0.142857)}
+64.583%{transform:scaleX(0.142857)}
+65.625%{transform:scaleX(0.000000)}
+85.417%{transform:scaleX(0)}100%{transform:scaleX(1)}}
+.remaining{visibility:visible}
 }
 </style>
 <defs><rect id="cell" x="2" y="2" width="12" height="12" rx="3"/></defs>
@@ -431,6 +449,16 @@
 <use class="d24" href="#cell" x="784" y="64" fill="#147356"/>
 <use class="d28" href="#cell" x="800" y="16" fill="#147356"/>
 <use class="d31" href="#cell" x="832" y="0" fill="#55dfab"/>
+<g id="progress" shape-rendering="crispEdges">
+<rect x="0" y="144" width="121" height="12" fill="#147356"/>
+<rect x="121" y="144" width="121" height="12" fill="#147356"/>
+<rect x="242" y="144" width="121" height="12" fill="#147356"/>
+<rect x="363" y="144" width="122" height="12" fill="#147356"/>
+<rect x="485" y="144" width="121" height="12" fill="#147356"/>
+<rect x="606" y="144" width="121" height="12" fill="#147356"/>
+<rect x="727" y="144" width="121" height="12" fill="#55dfab"/>
+<rect class="remaining" visibility="hidden" y="144" width="848" height="12" fill="#202b37"/>
+</g>
 <g class="snake" style="animation-delay:0.9600s">
 <rect x="4.5" y="4.5" width="7" height="7" rx="4" fill="#ff9975" opacity="0.370"/>
 </g>

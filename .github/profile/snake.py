@@ -63,7 +63,8 @@ def render(grid, dark=False):
     ink = "#ff9975" if dark else "#d94d24"
     path = route(grid)
     width = (max(x for x, _ in grid) + 1) * 16
-    lines = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {width} 112" width="{width}" height="112">',
+    height = 160 if path else 112
+    lines = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {width} {height}" width="{width}" height="{height}">',
              '<title>Xu Junhao · GitHub contributions over the past year</title>']
     ticks = max(42, len(path) + 16)
     duration = min(32, ticks * .16)
@@ -87,6 +88,15 @@ def render(grid, dark=False):
         lines += [f'.d{i}{{animation:eat{i} {duration:.3f}s linear infinite}}',
                   f'@keyframes eat{i}{{0%,{100*i/ticks:.3f}%{{opacity:1}}'
                   f'{100*(i+.5)/ticks:.3f}%,{100*(ticks-7)/ticks:.3f}%{{opacity:0}}100%{{opacity:1}}}}']
+    if hits:
+        # Uncover one equal share of the bar on each first visit, in path order.
+        lines += [f'.remaining{{transform-origin:{width}px 0;animation:collect {duration:.3f}s linear infinite}}',
+                  '@keyframes collect{']
+        for n, tick in enumerate(hits.values()):
+            lines += [f'{100*tick/ticks:.3f}%{{transform:scaleX({1-n/len(hits):.6f})}}',
+                      f'{100*(tick+.5)/ticks:.3f}%{{transform:scaleX({1-(n+1)/len(hits):.6f})}}']
+        lines += [f'{100*(ticks-7)/ticks:.3f}%{{transform:scaleX(0)}}100%{{transform:scaleX(1)}}}}',
+                  '.remaining{visibility:visible}']
     lines += ['}', '</style>', '<defs><rect id="cell" x="2" y="2" width="12" height="12" rx="3"/></defs>',
               '<g class="day">']
     for x, y in grid:
@@ -94,6 +104,15 @@ def render(grid, dark=False):
     lines.append('</g>')
     for (x, y), i in hits.items():
         lines.append(f'<use class="d{i}" href="#cell" x="{16*x}" y="{16*y}" fill="{colors[grid[x,y]]}"/>')
+    if hits:
+        lines.append('<g id="progress" shape-rendering="crispEdges">')
+        for n, pos in enumerate(hits):
+            left = round(n * width / len(hits))
+            right = round((n + 1) * width / len(hits))
+            lines.append(f'<rect x="{left}" y="144" width="{right-left}" height="12" fill="{colors[grid[pos]]}"/>')
+        # With reduced motion, the complete static color distribution stays visible.
+        lines += [f'<rect class="remaining" visibility="hidden" y="144" width="{width}" height="12" fill="{colors[0]}"/>',
+                  '</g>']
     if path:
         for k in reversed(range(7)):
             size = 13 - k

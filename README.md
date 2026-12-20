@@ -1,15 +1,17 @@
 # 👋 Hi there, I’m Xu Junhao.
 
-I’m curious by nature. I love trying new things, thinking about how they work, and **turning what I learn into something of my own**.
+I enjoy experimenting, thinking, learning, and creating.
 
-I’m also a fan of **open-source projects** of all kinds, from tiny weekend experiments to everyday developer tools.
+I work on **software development and AI**.
 
-One of my favorite things about open source is seeing how two people can solve the same problem in completely different ways.
+My background spans full-stack web development, WeChat Mini Programs, and multimodal AI.
+
+I’m also a fan of **open-source projects** of all kinds.
 
 <p>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/snake-dark.svg">
-  <img src="./assets/snake.svg" width="100%" alt="A snake follows the active days on my GitHub contribution calendar.">
+  <img src="./assets/snake.svg" width="100%" alt="A snake collects active days on my GitHub calendar. The bar below fills as it goes.">
 </picture>
 </p>
 

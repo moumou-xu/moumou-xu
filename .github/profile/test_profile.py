@@ -45,6 +45,24 @@ class ProfileTests(unittest.TestCase):
             self.assertIn((52, last), path)
             ET.fromstring(render(grid))
 
+    def test_progress_matches_first_visits(self):
+        grid = {(x, y): 0 for x in range(53) for y in range(7)}
+        self.assertNotIn('id="progress"', render(grid))
+        grid.update({(4, 3): 1, (5, 0): 4, (5, 3): 2, (5, 6): 3})
+        for dark in (False, True):
+            svg = ET.fromstring(render(grid, dark))
+            bar = svg.find(".//{*}g[@id='progress']")
+            active = svg.findall("./{*}use")
+            self.assertEqual(len(bar) - 1, 4)
+            self.assertEqual([e.get("fill") for e in bar[:-1]], [e.get("fill") for e in active])
+            self.assertEqual(sum(int(e.get("width")) for e in bar[:-1]), int(svg.get("width")))
+            self.assertEqual(bar[-1].get("visibility"), "hidden")
+            css = svg.find("{*}style").text
+            for cell in active:
+                tick = int(cell.get("class")[1:])
+                start = css.split(f"@keyframes eat{tick}{{0%,")[1].split("%")[0]
+                self.assertIn(f"{start}%{{transform:scaleX", css)
+
     def test_activity(self):
         feed = """<feed><entry><title>moumou-xu pushed to main</title><published>2026-12-01</published>
         <link href="https://github.com/moumou-xu/moumou-xu/compare/diff"/></entry></feed>"""
