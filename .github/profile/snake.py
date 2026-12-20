@@ -64,7 +64,7 @@ def render(grid, dark=False):
     path = route(grid)
     width = (max(x for x, _ in grid) + 1) * 16
     lines = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {width} 112" width="{width}" height="112">',
-             '<title>Junhon Xu · GitHub contributions over the past year</title>']
+             '<title>Xu Junhao · GitHub contributions over the past year</title>']
     ticks = max(42, len(path) + 16)
     duration = min(32, ticks * .16)
     step = duration / ticks
