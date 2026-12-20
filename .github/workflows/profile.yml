@@ -1,0 +1,42 @@
+name: Refresh profile
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '23 2 * * *'
+  push:
+    branches: [main]
+    paths:
+      - 'README.md'
+      - '.github/profile/**'
+      - '.github/workflows/profile.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refresh-profile
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    if: github.repository == 'moumou-xu/moumou-xu' && github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
+      - name: Render calendar and update the Markdown sections
+        env:
+          BLOG_FEED_URL: ${{ vars.BLOG_FEED_URL }}
+          WAKATIME_TOKEN: ${{ secrets.WAKATIME_TOKEN }}
+        run: python3 -B .github/profile/update.py
+      - name: Commit changes
+        run: |
+          git add README.md assets/snake.svg assets/snake-dark.svg
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "Refresh GitHub profile"
+          git push
+      - name: Check data sources
+        run: test ! -f .profile-warning
