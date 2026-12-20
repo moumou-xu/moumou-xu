@@ -34,6 +34,17 @@ class ProfileTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             Calendar().grid()
 
+    def test_partial_weeks(self):
+        for last in range(7):
+            grid = {(x, y): 0 for x in range(53) for y in range(7)
+                    if (x or y >= 4) and (x < 52 or y <= last)}
+            for cell in [(2, 0), (51, 6), (52, last)]:
+                grid[cell] = 4
+            path = route(grid)
+            self.assertTrue(set(path).issubset(grid))
+            self.assertIn((52, last), path)
+            ET.fromstring(render(grid))
+
     def test_activity(self):
         feed = """<feed><entry><title>moumou-xu pushed to main</title><published>2026-12-01</published>
         <link href="https://github.com/moumou-xu/moumou-xu/compare/diff"/></entry></feed>"""

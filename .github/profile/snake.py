@@ -33,12 +33,20 @@ def route(grid):
     first = cols[0]
     y = min(row for (x, row), v in grid.items() if v and x == first)
     x = max(first - 9, 0)
+    while (x, y) not in grid:
+        x += 1
     path = [(x, y)]
     for col in cols:
+        rows = [r for (c, r), v in grid.items() if c == col and v]
         while x < col:
+            # The last week only has cells through today. Turn before entering it.
+            if (x + 1, y) not in grid:
+                target = min(rows, key=lambda r: abs(y - r))
+                while y != target:
+                    y += 1 if target > y else -1
+                    path.append((x, y))
             x += 1
             path.append((x, y))
-        rows = [r for (c, r), v in grid.items() if c == col and v]
         for target in sorted({min(rows), max(rows)}, key=lambda r: abs(y - r)):
             while y != target:
                 y += 1 if target > y else -1
@@ -62,7 +70,7 @@ def render(grid, dark=False):
     step = duration / ticks
     hits = {}
     for i, pos in enumerate(path):
-        if grid[pos]:
+        if grid.get(pos):
             hits.setdefault(pos, i)
     lines += ['<style>', f'.day{{fill:{colors[0]}}}', '.snake{opacity:0}',
               '@media (prefers-reduced-motion:no-preference){',
