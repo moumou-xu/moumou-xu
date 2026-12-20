@@ -33,11 +33,29 @@ Master’s research · Computer Vision for Medical Imaging
 **[Henan University of Science and Technology](https://english.haust.edu.cn/)**<br>
 Bachelor’s degree in Software Engineering
 
-## Technical stack
+<a name="technical-stack"></a>
 
-![Python](./assets/python.svg) ![PyTorch](./assets/pytorch.svg) ![NumPy](./assets/numpy.svg) ![pandas](./assets/pandas.svg) ![scikit-learn](./assets/scikit.svg) ![Git](./assets/git.svg)
+## 🔧 Technical Stack (Still Expanding)
 
-For whole-slide images, I use UNI to turn each image patch into a vector of 1,024 features.
+For my **master’s research at NUIST**, I work on predicting gene expression from tissue images. In [st_pre](https://github.com/moumou-xu/st_pre), I use a frozen UNI encoder to turn each image patch into 1,024 features, then combine them with the spot’s position on the slide.
+
+![Python](./assets/python.svg) ![PyTorch](./assets/pytorch.svg) ![torchvision](./assets/torchvision.svg)
+
+In [deepspot_test](https://github.com/moumou-xu/deepspot_test), I focus on **data preparation and evaluation**. I check that the image patches line up with the measured spots and compare predictions with gene expression measurements in a held-out region.
+
+![NumPy](./assets/numpy.svg) ![pandas](./assets/pandas.svg) ![SciPy](./assets/scipy.svg) ![scikit-learn](./assets/scikit.svg)
+
+As a **software engineering undergraduate at HAUST**, I built web applications with Vue.js on the front end, Spring Boot on the back end and MySQL for storage.
+
+![HTML5](./assets/html.svg) ![CSS](./assets/css.svg) ![JavaScript](./assets/js.svg) ![Vue.js](./assets/vue.svg) ![Spring Boot](./assets/spring.svg) ![MySQL](./assets/mysql.svg)
+
+I also built **WeChat Mini Programs**, working on mobile interfaces and navigation within WeChat.
+
+![WeChat Mini Programs](./assets/wechat.svg)
+
+**Tools I use for development and research**
+
+![VS Code](./assets/vscode.svg) ![PyCharm](./assets/pycharm.svg) ![IntelliJ IDEA](./assets/idea.svg) ![Git](./assets/git.svg) ![Linux](./assets/linux.svg) ![Docker](./assets/docker.svg) ![LaTeX](./assets/latex.svg)
 
 <!-- weekly:start -->
 <!-- weekly:end -->
