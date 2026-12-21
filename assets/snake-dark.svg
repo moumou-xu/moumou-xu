@@ -36,7 +36,7 @@
 56.250%{transform:translate(800px,32px);opacity:1.00}
 58.333%{transform:translate(800px,16px);opacity:1.00}
 60.417%{transform:translate(816px,16px);opacity:1.00}
-62.500%{transform:translate(816px,0px);opacity:0.67}
+62.500%{transform:translate(832px,16px);opacity:0.67}
 64.583%{transform:translate(832px,0px);opacity:0.33}
 66.667%,100%{transform:translate(832px,0px);opacity:0}
 }
@@ -52,23 +52,27 @@
 @keyframes eat24{0%,50.000%{opacity:1}51.042%,85.417%{opacity:0}100%{opacity:1}}
 .d28{animation:eat28 7.680s linear infinite}
 @keyframes eat28{0%,58.333%{opacity:1}59.375%,85.417%{opacity:0}100%{opacity:1}}
+.d30{animation:eat30 7.680s linear infinite}
+@keyframes eat30{0%,62.500%{opacity:1}63.542%,85.417%{opacity:0}100%{opacity:1}}
 .d31{animation:eat31 7.680s linear infinite}
 @keyframes eat31{0%,64.583%{opacity:1}65.625%,85.417%{opacity:0}100%{opacity:1}}
 .remaining{transform-origin:848px 0;animation:collect 7.680s linear infinite}
 @keyframes collect{
 18.750%{transform:scaleX(1.000000)}
-19.792%{transform:scaleX(0.857143)}
-20.833%{transform:scaleX(0.857143)}
-21.875%{transform:scaleX(0.714286)}
-29.167%{transform:scaleX(0.714286)}
-30.208%{transform:scaleX(0.571429)}
-45.833%{transform:scaleX(0.571429)}
-46.875%{transform:scaleX(0.428571)}
-50.000%{transform:scaleX(0.428571)}
-51.042%{transform:scaleX(0.285714)}
-58.333%{transform:scaleX(0.285714)}
-59.375%{transform:scaleX(0.142857)}
-64.583%{transform:scaleX(0.142857)}
+19.792%{transform:scaleX(0.875000)}
+20.833%{transform:scaleX(0.875000)}
+21.875%{transform:scaleX(0.750000)}
+29.167%{transform:scaleX(0.750000)}
+30.208%{transform:scaleX(0.625000)}
+45.833%{transform:scaleX(0.625000)}
+46.875%{transform:scaleX(0.500000)}
+50.000%{transform:scaleX(0.500000)}
+51.042%{transform:scaleX(0.375000)}
+58.333%{transform:scaleX(0.375000)}
+59.375%{transform:scaleX(0.250000)}
+62.500%{transform:scaleX(0.250000)}
+63.542%{transform:scaleX(0.125000)}
+64.583%{transform:scaleX(0.125000)}
 65.625%{transform:scaleX(0.000000)}
 85.417%{transform:scaleX(0)}100%{transform:scaleX(1)}}
 .remaining{visibility:visible}
@@ -441,6 +445,7 @@
 <use href="#cell" x="816" y="80"/>
 <use href="#cell" x="816" y="96"/>
 <use href="#cell" x="832" y="0"/>
+<use href="#cell" x="832" y="16"/>
 </g>
 <use class="d9" href="#cell" x="704" y="32" fill="#147356"/>
 <use class="d10" href="#cell" x="704" y="48" fill="#147356"/>
@@ -448,15 +453,17 @@
 <use class="d22" href="#cell" x="768" y="80" fill="#147356"/>
 <use class="d24" href="#cell" x="784" y="64" fill="#147356"/>
 <use class="d28" href="#cell" x="800" y="16" fill="#147356"/>
+<use class="d30" href="#cell" x="832" y="16" fill="#55dfab"/>
 <use class="d31" href="#cell" x="832" y="0" fill="#55dfab"/>
 <g id="progress" shape-rendering="crispEdges">
-<rect x="0" y="144" width="121" height="12" fill="#147356"/>
-<rect x="121" y="144" width="121" height="12" fill="#147356"/>
-<rect x="242" y="144" width="121" height="12" fill="#147356"/>
-<rect x="363" y="144" width="122" height="12" fill="#147356"/>
-<rect x="485" y="144" width="121" height="12" fill="#147356"/>
-<rect x="606" y="144" width="121" height="12" fill="#147356"/>
-<rect x="727" y="144" width="121" height="12" fill="#55dfab"/>
+<rect x="0" y="144" width="106" height="12" fill="#147356"/>
+<rect x="106" y="144" width="106" height="12" fill="#147356"/>
+<rect x="212" y="144" width="106" height="12" fill="#147356"/>
+<rect x="318" y="144" width="106" height="12" fill="#147356"/>
+<rect x="424" y="144" width="106" height="12" fill="#147356"/>
+<rect x="530" y="144" width="106" height="12" fill="#147356"/>
+<rect x="636" y="144" width="106" height="12" fill="#55dfab"/>
+<rect x="742" y="144" width="106" height="12" fill="#55dfab"/>
 <rect class="remaining" visibility="hidden" y="144" width="848" height="12" fill="#202b37"/>
 </g>
 <g class="snake" style="animation-delay:0.9600s">
