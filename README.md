@@ -62,6 +62,7 @@ As an **undergraduate at HAUST**, I built web applications and WeChat Mini Progr
 ## ⚡ GitHub Activity
 
 <!-- activity:start -->
+- 2026-12-21 · [G2Plot](https://github.com/moumou-xu/G2Plot) · Created the `scenario/gpu-queue-replay` branch
 - 2026-12-07 · [deepspot_test](https://github.com/moumou-xu/deepspot_test) · Created the `main` branch
 - 2026-11-27 · [st_pre](https://github.com/moumou-xu/st_pre) · Created the `master` branch
 <!-- activity:end -->
