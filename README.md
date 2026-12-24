@@ -62,11 +62,11 @@ As an **undergraduate at HAUST**, I built web applications and WeChat Mini Progr
 ## ⚡ GitHub Activity
 
 <!-- activity:start -->
+- 2026-12-22 · [ling-cookbook](https://github.com/moumou-xu/ling-cookbook) · Created the `finetuning/tool-failure-recovery` branch
 - 2026-12-22 · [GPT-Vis](https://github.com/moumou-xu/GPT-Vis) · Pushed commits
 - 2026-12-22 · [ling-cookbook](https://github.com/moumou-xu/ling-cookbook) · Published a release
 - 2026-12-21 · [GPT-Vis](https://github.com/moumou-xu/GPT-Vis) · Created the `gallery/bus-wait` branch
 - 2026-12-21 · [G2Plot](https://github.com/moumou-xu/G2Plot) · Created the `scenario/gpu-queue-replay` branch
-- 2026-12-07 · [deepspot_test](https://github.com/moumou-xu/deepspot_test) · Created the `main` branch
 <!-- activity:end -->
 
 [View all repositories](https://github.com/moumou-xu?tab=repositories)
