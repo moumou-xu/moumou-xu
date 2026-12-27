@@ -6,41 +6,41 @@
 @media (prefers-reduced-motion:no-preference){
 .snake{animation:move 8.000s linear infinite}
 @keyframes move{
-0.000%{transform:translate(560px,32px);opacity:1.00}
-2.000%{transform:translate(576px,32px);opacity:1.00}
-4.000%{transform:translate(592px,32px);opacity:1.00}
-6.000%{transform:translate(608px,32px);opacity:1.00}
-8.000%{transform:translate(624px,32px);opacity:1.00}
-10.000%{transform:translate(640px,32px);opacity:1.00}
-12.000%{transform:translate(656px,32px);opacity:1.00}
-14.000%{transform:translate(672px,32px);opacity:1.00}
-16.000%{transform:translate(688px,32px);opacity:1.00}
-18.000%{transform:translate(704px,32px);opacity:1.00}
-20.000%{transform:translate(704px,48px);opacity:1.00}
-22.000%{transform:translate(720px,48px);opacity:1.00}
-24.000%{transform:translate(720px,32px);opacity:1.00}
-26.000%{transform:translate(720px,16px);opacity:1.00}
-28.000%{transform:translate(720px,0px);opacity:1.00}
-30.000%{transform:translate(736px,0px);opacity:1.00}
-32.000%{transform:translate(752px,0px);opacity:1.00}
-34.000%{transform:translate(768px,0px);opacity:1.00}
-36.000%{transform:translate(768px,16px);opacity:1.00}
-38.000%{transform:translate(768px,32px);opacity:1.00}
-40.000%{transform:translate(768px,48px);opacity:1.00}
-42.000%{transform:translate(768px,64px);opacity:1.00}
-44.000%{transform:translate(768px,80px);opacity:1.00}
-46.000%{transform:translate(784px,80px);opacity:1.00}
-48.000%{transform:translate(784px,64px);opacity:1.00}
-50.000%{transform:translate(800px,64px);opacity:1.00}
-52.000%{transform:translate(800px,48px);opacity:1.00}
-54.000%{transform:translate(800px,32px);opacity:1.00}
-56.000%{transform:translate(800px,16px);opacity:1.00}
-58.000%{transform:translate(816px,16px);opacity:1.00}
-60.000%{transform:translate(832px,16px);opacity:1.00}
-62.000%{transform:translate(832px,0px);opacity:1.00}
-64.000%{transform:translate(832px,16px);opacity:0.67}
-66.000%{transform:translate(832px,32px);opacity:0.33}
-68.000%,100%{transform:translate(832px,32px);opacity:0}
+0.000%{transform:translate(544px,32px);opacity:1.00}
+2.000%{transform:translate(560px,32px);opacity:1.00}
+4.000%{transform:translate(576px,32px);opacity:1.00}
+6.000%{transform:translate(592px,32px);opacity:1.00}
+8.000%{transform:translate(608px,32px);opacity:1.00}
+10.000%{transform:translate(624px,32px);opacity:1.00}
+12.000%{transform:translate(640px,32px);opacity:1.00}
+14.000%{transform:translate(656px,32px);opacity:1.00}
+16.000%{transform:translate(672px,32px);opacity:1.00}
+18.000%{transform:translate(688px,32px);opacity:1.00}
+20.000%{transform:translate(688px,48px);opacity:1.00}
+22.000%{transform:translate(704px,48px);opacity:1.00}
+24.000%{transform:translate(704px,32px);opacity:1.00}
+26.000%{transform:translate(704px,16px);opacity:1.00}
+28.000%{transform:translate(704px,0px);opacity:1.00}
+30.000%{transform:translate(720px,0px);opacity:1.00}
+32.000%{transform:translate(736px,0px);opacity:1.00}
+34.000%{transform:translate(752px,0px);opacity:1.00}
+36.000%{transform:translate(752px,16px);opacity:1.00}
+38.000%{transform:translate(752px,32px);opacity:1.00}
+40.000%{transform:translate(752px,48px);opacity:1.00}
+42.000%{transform:translate(752px,64px);opacity:1.00}
+44.000%{transform:translate(752px,80px);opacity:1.00}
+46.000%{transform:translate(768px,80px);opacity:1.00}
+48.000%{transform:translate(768px,64px);opacity:1.00}
+50.000%{transform:translate(784px,64px);opacity:1.00}
+52.000%{transform:translate(784px,48px);opacity:1.00}
+54.000%{transform:translate(784px,32px);opacity:1.00}
+56.000%{transform:translate(784px,16px);opacity:1.00}
+58.000%{transform:translate(800px,16px);opacity:1.00}
+60.000%{transform:translate(816px,16px);opacity:1.00}
+62.000%{transform:translate(816px,0px);opacity:1.00}
+64.000%{transform:translate(816px,16px);opacity:0.67}
+66.000%{transform:translate(816px,32px);opacity:0.33}
+68.000%,100%{transform:translate(816px,32px);opacity:0}
 }
 .d9{animation:eat9 8.000s linear infinite}
 @keyframes eat9{0%,18.000%{opacity:1}19.000%,86.000%{opacity:0}100%{opacity:1}}
@@ -451,22 +451,16 @@
 <use href="#cell" x="816" y="80"/>
 <use href="#cell" x="816" y="96"/>
 <use href="#cell" x="832" y="0"/>
-<use href="#cell" x="832" y="16"/>
-<use href="#cell" x="832" y="32"/>
-<use href="#cell" x="832" y="48"/>
-<use href="#cell" x="832" y="64"/>
-<use href="#cell" x="832" y="80"/>
-<use href="#cell" x="832" y="96"/>
 </g>
-<use class="d9" href="#cell" x="704" y="32" fill="#147356"/>
-<use class="d10" href="#cell" x="704" y="48" fill="#147356"/>
-<use class="d14" href="#cell" x="720" y="0" fill="#147356"/>
-<use class="d22" href="#cell" x="768" y="80" fill="#147356"/>
-<use class="d24" href="#cell" x="784" y="64" fill="#147356"/>
-<use class="d28" href="#cell" x="800" y="16" fill="#147356"/>
-<use class="d30" href="#cell" x="832" y="16" fill="#55dfab"/>
-<use class="d31" href="#cell" x="832" y="0" fill="#55dfab"/>
-<use class="d33" href="#cell" x="832" y="32" fill="#147356"/>
+<use class="d9" href="#cell" x="688" y="32" fill="#147356"/>
+<use class="d10" href="#cell" x="688" y="48" fill="#147356"/>
+<use class="d14" href="#cell" x="704" y="0" fill="#147356"/>
+<use class="d22" href="#cell" x="752" y="80" fill="#147356"/>
+<use class="d24" href="#cell" x="768" y="64" fill="#147356"/>
+<use class="d28" href="#cell" x="784" y="16" fill="#147356"/>
+<use class="d30" href="#cell" x="816" y="16" fill="#55dfab"/>
+<use class="d31" href="#cell" x="816" y="0" fill="#55dfab"/>
+<use class="d33" href="#cell" x="816" y="32" fill="#147356"/>
 <g id="progress" shape-rendering="crispEdges">
 <rect x="0" y="144" width="94" height="12" fill="#147356"/>
 <rect x="94" y="144" width="94" height="12" fill="#147356"/>
